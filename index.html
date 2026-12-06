@@ -1,0 +1,432 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BookSpace - Perpustakaan Digital</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">
+                Book<span>Space.</span>
+            </a>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Beranda</a></li>
+                <li><a href="#books" class="nav-link">Jelajahi Buku</a></li>
+                <li><a href="#categories" class="nav-link">Kategori</a></li>
+                <li><a href="#about" class="nav-link">Tentang Kami</a></li>
+            </ul>
+
+            <a href="#borrow" class="btn-primary nav-button">
+                Pinjam Buku
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+                ☰
+            </button>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- BAGIAN UTAMA -->
+        <section class="hero" id="home">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+                    <span class="section-label">SELAMAT DATANG DI BOOKSPACE</span>
+
+                    <h1>
+                        Temukan Dunia
+                        <span>Pengetahuan</span>
+                    </h1>
+
+                    <p>
+                        Jelajahi berbagai koleksi buku menarik dan perluas
+                        wawasanmu bersama BookSpace. Perpustakaan digital
+                        yang hadir untuk semua pecinta ilmu pengetahuan.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#books" class="btn-primary">
+                            Jelajahi Buku
+                        </a>
+
+                        <a href="#about" class="btn-outline">
+                            Selengkapnya
+                        </a>
+                    </div>
+
+                    <div class="hero-info">
+                        <div>
+                            <h3>100+</h3>
+                            <p>Koleksi Buku</p>
+                        </div>
+
+                        <div>
+                            <h3>10+</h3>
+                            <p>Kategori</p>
+                        </div>
+
+                        <div>
+                            <h3>500+</h3>
+                            <p>Pembaca</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=900"
+                        alt="Interior perpustakaan BookSpace"
+                    >
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- PENCARIAN BUKU -->
+        <section class="search-section">
+            <div class="container">
+
+                <div class="search-box">
+                    <div>
+                        <h3>Temukan Buku Favoritmu</h3>
+                        <p>Cari buku berdasarkan judul atau nama penulis.</p>
+                    </div>
+
+                    <div class="search-input">
+                        <input
+                            type="text"
+                            id="searchInput"
+                            placeholder="Masukkan judul atau nama penulis..."
+                        >
+
+                        <button type="button" id="searchButton">
+                            Cari Buku
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- KATEGORI BUKU -->
+        <section class="categories section-padding" id="categories">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="section-label">KATEGORI BUKU</span>
+                        <h2>Jelajahi Kategori</h2>
+                    </div>
+
+                    <p>
+                        Temukan bacaan sesuai minat dan kebutuhanmu.
+                    </p>
+                </div>
+
+                <div class="category-grid">
+
+                    <button class="category-card" data-category="Novel">
+                        <span>📖</span>
+                        <h3>Novel</h3>
+                    </button>
+
+                    <button class="category-card" data-category="Pendidikan">
+                        <span>🎓</span>
+                        <h3>Pendidikan</h3>
+                    </button>
+
+                    <button class="category-card" data-category="Teknologi">
+                        <span>💻</span>
+                        <h3>Teknologi</h3>
+                    </button>
+
+                    <button class="category-card" data-category="Sejarah">
+                        <span>🏛️</span>
+                        <h3>Sejarah</h3>
+                    </button>
+
+                    <button class="category-card" data-category="Bisnis">
+                        <span>📊</span>
+                        <h3>Bisnis</h3>
+                    </button>
+
+                    <button class="category-card" data-category="Sains">
+                        <span>🔬</span>
+                        <h3>Sains</h3>
+                    </button>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- KATALOG BUKU -->
+        <section class="books section-padding" id="books">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="section-label">KOLEKSI KAMI</span>
+                        <h2>Buku Populer</h2>
+                    </div>
+
+                    <button class="btn-outline" id="showAllBooks">
+                        Lihat Semua Buku
+                    </button>
+                </div>
+
+                <div class="book-grid" id="bookList">
+
+                    <!-- Data buku akan dimuat menggunakan AJAX -->
+
+                </div>
+
+                <p class="loading-message" id="loadingMessage">
+                    Sedang memuat koleksi buku...
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- TENTANG KAMI -->
+        <section class="about section-padding" id="about">
+            <div class="container about-content">
+
+                <div class="about-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=900"
+                        alt="Rak buku perpustakaan"
+                    >
+                </div>
+
+                <div class="about-text">
+                    <span class="section-label">TENTANG BOOKSPACE</span>
+
+                    <h2>Membaca Hari Ini, Memimpin Masa Depan</h2>
+
+                    <p>
+                        BookSpace merupakan perpustakaan digital yang
+                        menyediakan berbagai koleksi buku dari beragam
+                        kategori untuk mendukung kegiatan membaca dan
+                        belajar.
+                    </p>
+
+                    <p>
+                        Kami hadir untuk memudahkan pengguna dalam
+                        menemukan informasi buku dan melakukan simulasi
+                        peminjaman secara praktis.
+                    </p>
+
+                    <a href="#borrow" class="btn-primary">
+                        Mulai Meminjam
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- FORMULIR PEMINJAMAN -->
+        <section class="borrow section-padding" id="borrow">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="section-label">PEMINJAMAN BUKU</span>
+                        <h2>Formulir Peminjaman Buku</h2>
+                    </div>
+                </div>
+
+                <div class="borrow-wrapper">
+
+                    <form id="borrowForm" class="borrow-form">
+
+                        <div class="form-group">
+                            <label for="borrowerName">Nama Lengkap *</label>
+                            <input
+                                type="text"
+                                id="borrowerName"
+                                placeholder="Masukkan nama lengkap"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="borrowerEmail">Alamat Email *</label>
+                            <input
+                                type="email"
+                                id="borrowerEmail"
+                                placeholder="contoh@email.com"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="borrowerPhone">Nomor Telepon *</label>
+                            <input
+                                type="tel"
+                                id="borrowerPhone"
+                                placeholder="08xxxxxxxxxx"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="borrowBook">Pilih Buku *</label>
+                            <select id="borrowBook" required>
+                                <option value="">Pilih buku yang ingin dipinjam</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="borrowDate">Tanggal Peminjaman *</label>
+                            <input
+                                type="date"
+                                id="borrowDate"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="borrowNote">Catatan Tambahan</label>
+                            <textarea
+                                id="borrowNote"
+                                rows="4"
+                                placeholder="Masukkan catatan jika diperlukan"
+                            ></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-primary submit-btn">
+                            Kirim Peminjaman
+                        </button>
+
+                        <p id="formMessage" class="form-message"></p>
+
+                    </form>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- DATA PEMINJAMAN -->
+        <section class="borrow-data section-padding">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="section-label">RIWAYAT PEMINJAMAN</span>
+                        <h2>Data Peminjaman Buku</h2>
+                    </div>
+                </div>
+
+                <div class="table-wrapper">
+
+                    <table class="borrow-table">
+                        <thead>
+                            <tr>
+                                <th>No.</th>
+                                <th>Nama Peminjam</th>
+                                <th>Judul Buku</th>
+                                <th>Tanggal Pinjam</th>
+                                <th>Status</th>
+                                <th>Aksi</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="borrowList">
+                            <tr>
+                                <td colspan="6">
+                                    Belum ada data peminjaman.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- KONTAK -->
+        <section class="contact section-padding">
+            <div class="container contact-content">
+
+                <span class="section-label">HUBUNGI KAMI</span>
+
+                <h2>Mari Terus Membaca Bersama</h2>
+
+                <p>
+                    Terima kasih telah menjadi bagian dari BookSpace.
+                    Mari bangun kebiasaan membaca dan berbagi ilmu
+                    pengetahuan bersama.
+                </p>
+
+                <a href="mailto:bookspace@example.com" class="btn-primary">
+                    Hubungi Kami
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <div>
+                <a href="#home" class="logo">
+                    Book<span>Space.</span>
+                </a>
+
+                <p>
+                    Temukan, Baca, dan Perluas Wawasan.
+                </p>
+            </div>
+
+            <p>
+                &copy; 2026 BookSpace - Perpustakaan Digital.
+                Seluruh Hak Dilindungi.
+            </p>
+
+        </div>
+    </footer>
+
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>

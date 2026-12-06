@@ -1,0 +1,225 @@
+
+[
+  {
+    "id": 1,
+    "judul": "Laskar Pelangi",
+    "penulis": "Andrea Hirata",
+    "kategori": "Novel",
+    "tahun": 2005,
+    "penerbit": "Bentang Pustaka",
+    "stok": 8,
+    "deskripsi": "Kisah perjuangan sepuluh anak Belitung dalam meraih pendidikan dan mengejar impian di tengah keterbatasan.",
+    "gambar": "https://covers.openlibrary.org/b/isbn/9789793062792-L.jpg"
+  },
+  {
+    "id": 2,
+    "judul": "Bumi Manusia",
+    "penulis": "Pramoedya Ananta Toer",
+    "kategori": "Novel",
+    "tahun": 1980,
+    "penerbit": "Hasta Mitra",
+    "stok": 6,
+    "deskripsi": "Novel yang menceritakan kehidupan Minke dan perjuangannya menghadapi ketidakadilan pada masa kolonial.",
+    "gambar": "https://covers.openlibrary.org/b/isbn/9789799731234-L.jpg"
+  },
+  {
+    "id": 3,
+    "judul": "Negeri 5 Menara",
+    "penulis": "Ahmad Fuadi",
+    "kategori": "Novel",
+    "tahun": 2009,
+    "penerbit": "Gramedia Pustaka Utama",
+    "stok": 7,
+    "deskripsi": "Kisah enam sahabat yang belajar di pesantren dan memiliki mimpi besar untuk menjelajahi dunia.",
+    "gambar": "https://covers.openlibrary.org/b/isbn/9789792248616-L.jpg"
+  },
+  {
+    "id": 4,
+    "judul": "Atomic Habits",
+    "penulis": "James Clear",
+    "kategori": "Pendidikan",
+    "tahun": 2018,
+    "penerbit": "Avery",
+    "stok": 5,
+    "deskripsi": "Panduan membangun kebiasaan baik melalui perubahan kecil yang dilakukan secara konsisten.",
+    "gambar": "https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg"
+  },
+  {
+    "id": 5,
+    "judul": "Filosofi Teras",
+    "penulis": "Henry Manampiring",
+    "kategori": "Pendidikan",
+    "tahun": 2018,
+    "penerbit": "Kompas",
+    "stok": 9,
+    "deskripsi": "Pengantar filsafat Stoisisme untuk membantu menghadapi emosi negatif dan menjalani kehidupan dengan lebih bijak.",
+    "gambar": "https://covers.openlibrary.org/b/isbn/9786024125189-L.jpg"
+  },
+  {
+    "id": 6,
+    "judul": "Clean Code",
+    "penulis": "Robert C. Martin",
+    "kategori": "Teknologi",
+    "tahun": 2008,
+    "penerbit": "Prentice Hall",
+    "stok": 4,
+    "deskripsi": "Membahas prinsip penulisan kode program yang bersih, mudah dibaca, dan mudah dipelihara.",
+    "gambar": "https://covers.openlibrary.org/b/isbn/9780132350884-L.jpg"
+  },
+  {
+    "id": 7,
+    "judul": "The Pragmatic Programmer",
+    "penulis": "David Thomas dan Andrew Hunt",
+    "kategori": "Teknologi",
+    "tahun": 1999,
+    "penerbit": "Addison-Wesley",
+    "stok": 5,
+    "deskripsi": "Panduan praktis bagi programmer untuk meningkatkan keterampilan, pola pikir, dan kualitas pengembangan perangkat lunak.",
+    "gambar": "https://covers.openlibrary.org/b/isbn/9780201616224-L.jpg"
+  },
+  {
+    "id": 8,
+    "judul": "Sejarah Dunia yang Disembunyikan",
+    "penulis": "Jonathan Black",
+    "kategori": "Sejarah",
+    "tahun": 2007,
+    "penerbit": "Alvabet",
+    "stok": 6,
+    "deskripsi": "Membahas berbagai perspektif sejarah dunia, mitologi, dan pemikiran peradaban manusia.",
+    "gambar": "https://covers.openlibrary.org/b/isbn/9786029193344-L.jpg"
+  },
+  {
+    "id": 9,
+    "judul": "Rich Dad Poor Dad",
+    "penulis": "Robert T. Kiyosaki",
+    "kategori": "Bisnis",
+    "tahun": 1997,
+    "penerbit": "Warner Books",
+    "stok": 8,
+    "deskripsi": "Membahas perbedaan pola pikir keuangan dan pentingnya memahami aset, kewajiban, serta investasi.",
+    "gambar": "https://covers.openlibrary.org/b/isbn/9781612680194-L.jpg"
+  },
+  {
+    "id": 10,
+    "judul": "The Psychology of Money",
+    "penulis": "Morgan Housel",
+    "kategori": "Bisnis",
+    "tahun": 2020,
+    "penerbit": "Harriman House",
+    "stok": 7,
+    "deskripsi": "Menjelaskan hubungan antara perilaku manusia, emosi, dan pengambilan keputusan dalam mengelola uang.",
+    "gambar": "https://covers.openlibrary.org/b/isbn/9780857197689-L.jpg"
+  },
+  {
+    "id": 11,
+    "judul": "A Brief History of Time",
+    "penulis": "Stephen Hawking",
+    "kategori": "Sains",
+    "tahun": 1988,
+    "penerbit": "Bantam Books",
+    "stok": 4,
+    "deskripsi": "Mengenalkan konsep alam semesta, lubang hitam, ruang, waktu, dan asal-usul kosmos.",
+    "gambar": "https://covers.openlibrary.org/b/isbn/9780553380163-L.jpg"
+  },
+  {
+    "id": 12,
+    "judul": "Sapiens",
+    "penulis": "Yuval Noah Harari",
+    "kategori": "Sejarah",
+    "tahun": 2011,
+    "penerbit": "Harvill Secker",
+    "stok": 6,
+    "deskripsi": "Mengulas perjalanan panjang manusia dari masa prasejarah hingga terbentuknya peradaban modern.",
+    "gambar": "https://covers.openlibrary.org/b/isbn/9780062316097-L.jpg"
+  },
+  {
+    "id": 13,
+    "judul": "Bintang",
+    "penulis": "Tere Liye",
+    "kategori": "Novel",
+    "tahun": 2017,
+    "penerbit": "Gramedia Pustaka Utama",
+    "stok": 7,
+    "deskripsi": "Petualangan dunia paralel yang menghadirkan persahabatan, keberanian, dan perjuangan menghadapi kekuatan besar.",
+    "gambar": "https://covers.openlibrary.org/b/isbn/9786020351170-L.jpg"
+  },
+  {
+    "id": 14,
+    "judul": "Perahu Kertas",
+    "penulis": "Dee Lestari",
+    "kategori": "Novel",
+    "tahun": 2009,
+    "penerbit": "Bentang Pustaka",
+    "stok": 6,
+    "deskripsi": "Kisah Kugy dan Keenan tentang cinta, persahabatan, mimpi, serta perjalanan menemukan jati diri.",
+    "gambar": "https://covers.openlibrary.org/b/isbn/9789791227780-L.jpg"
+  },
+  {
+    "id": 15,
+    "judul": "Deep Work",
+    "penulis": "Cal Newport",
+    "kategori": "Pendidikan",
+    "tahun": 2016,
+    "penerbit": "Grand Central Publishing",
+    "stok": 5,
+    "deskripsi": "Membahas cara meningkatkan fokus dan produktivitas melalui pekerjaan mendalam tanpa gangguan.",
+    "gambar": "https://covers.openlibrary.org/b/isbn/9781455586691-L.jpg"
+  },
+  {
+    "id": 16,
+    "judul": "Introduction to Algorithms",
+    "penulis": "Thomas H. Cormen dkk.",
+    "kategori": "Teknologi",
+    "tahun": 2022,
+    "penerbit": "MIT Press",
+    "stok": 3,
+    "deskripsi": "Buku pembelajaran algoritma dan struktur data yang membahas berbagai konsep penting dalam ilmu komputer.",
+    "gambar": "https://covers.openlibrary.org/b/isbn/9780262046305-L.jpg"
+  },
+  {
+    "id": 17,
+    "judul": "The Art of War",
+    "penulis": "Sun Tzu",
+    "kategori": "Sejarah",
+    "tahun": 2005,
+    "penerbit": "Shambhala",
+    "stok": 8,
+    "deskripsi": "Karya klasik tentang strategi, kepemimpinan, perencanaan, dan pemikiran dalam menghadapi konflik.",
+    "gambar": "https://covers.openlibrary.org/b/isbn/9781590302255-L.jpg"
+  },
+  {
+    "id": 18,
+    "judul": "Start With Why",
+    "penulis": "Simon Sinek",
+    "kategori": "Bisnis",
+    "tahun": 2009,
+    "penerbit": "Portfolio",
+    "stok": 5,
+    "deskripsi": "Menjelaskan pentingnya memahami alasan dan tujuan utama dalam membangun bisnis serta kepemimpinan.",
+    "gambar": "https://covers.openlibrary.org/b/isbn/9781591846444-L.jpg"
+  }
+
+  ,
+  {
+    "id": 19,
+    "judul": "The Lean Startup",
+    "penulis": "Eric Ries",
+    "kategori": "Bisnis",
+    "tahun": 2011,
+    "penerbit": "Crown Business",
+    "stok": 5,
+    "deskripsi": "Membahas metode membangun bisnis dan mengembangkan produk melalui eksperimen, inovasi, serta evaluasi berkelanjutan.",
+    "gambar": "https://covers.openlibrary.org/b/isbn/9780307887894-L.jpg"
+  },
+  {
+    "id": 20,
+    "judul": "The Selfish Gene",
+    "penulis": "Richard Dawkins",
+    "kategori": "Sains",
+    "tahun": 1976,
+    "penerbit": "Oxford University Press",
+    "stok": 4,
+    "deskripsi": "Membahas teori evolusi dari sudut pandang gen dan bagaimana seleksi alam memengaruhi kehidupan.",
+    "gambar": "https://covers.openlibrary.org/b/isbn/9780198788607-L.jpg"
+  }
+]
