@@ -61,4 +61,9 @@ BOOKSPACE/
 Screenshot halaman website akan ditambahkan pada bagian ini.
 
 ## Video Tutorial
+
 Link video tutorial akan ditambahkan setelah proses perekaman selesai.
+
+## Informasi Website
+
+Website BookSpace merupakan proyek UAS Pemrograman Web 1 yang dikembangkan menggunakan HTML, CSS, dan JavaScript.
