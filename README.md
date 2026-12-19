@@ -67,7 +67,7 @@ Screenshot halaman website akan ditambahkan pada bagian ini.
 
 
 ## Video Tutorial
-
+https://youtu.be/8DPxdc3Bixs?si=4XsKfSxS4LGI_iXb
 Link video tutorial akan ditambahkan setelah proses perekaman selesai.
 
 ## Informasi Website
