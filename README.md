@@ -59,6 +59,7 @@ BOOKSPACE/
 
 ## Screenshot Website
 Screenshot halaman website akan ditambahkan pada bagian ini.
+![Halaman beranda](ss/Screenshot 2026-12-19 174052.png) 
 
 ## Video Tutorial
 
