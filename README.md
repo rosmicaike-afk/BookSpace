@@ -60,6 +60,11 @@ BOOKSPACE/
 ## Screenshot Website
 Screenshot halaman website akan ditambahkan pada bagian ini.
 ![Halaman Beranda](ss/Screenshot%202026-12-19%20174052.png)
+![Halaman Buku](ss/Screenshot%202026-12-19%20174116.png)
+![Halaman Kategori](ss/Screenshot%202026-12-19%20174135.png)
+![Halaman Tentang](ss/Screenshot%202026-12-19%20174154.png)
+![Halaman Formulir](ss/Screenshot%202026-12-19%20174310.png)
+
 
 ## Video Tutorial
 
